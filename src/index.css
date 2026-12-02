@@ -1,0 +1,12 @@
+/* Tailwind : fournit les classes utilisées dans App.jsx (flex, h-screen, md:w-80, etc.). */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* L'appli occupe toute la fenêtre, sans marge parasite. */
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
