@@ -1,8 +1,9 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 
-// Vite sert l'application en local (npm run dev) et la compile pour la mise en ligne (npm run build).
+// base "./" : le site fonctionne aussi bien à la racine qu'en sous-dossier (ex. GitHub Pages /B-ta/).
 // Tailwind est branché via postcss.config.js.
 export default defineConfig({
+  base: "./",
   plugins: [react()],
 });
